@@ -14,7 +14,7 @@ public class Cars {
         Cars data = new Cars();
         data.carMake("Hyundai");
         data.carModel("i10");
-        data.carYear(2025);
+        data.carYear(2026);
 
     }
 }
